@@ -1,29 +1,38 @@
-<h1 align="center">Elías Muñoz</h1>
+<h1 align="center">Hola, soy Elías Muñoz 👋</h1>
 
 <p align="center"><b>Desarrollador full stack con enfoque en backend · Java, Spring Boot y .NET</b></p>
 
-Ingeniero en Informática. Desarrollo backend con Java y Spring Boot, y también con C# y .NET. En frontend trabajo con
-Angular, React y Next.js.
+💻 Ingeniero en Informática. Desarrollo backend con Java y Spring Boot, y también con C# y .NET, sobre PostgreSQL y
+Docker. En frontend trabajo con Angular, React y Next.js.
 
-Me gusta construir sistemas que se puedan mantener y hacer crecer: código ordenado, buenas pruebas y despliegues
+🧩 Me gusta construir sistemas que se puedan mantener y hacer crecer: código ordenado, buenas pruebas y despliegues
 automatizados.
 
-Incorporo agentes de IA como Claude Code y Codex a mi flujo de trabajo para ser más productivo, con criterio propio en
+🤖 Incorporo agentes de IA como Claude Code y Codex a mi flujo de trabajo para ser más productivo, con criterio propio en
 el diseño y la revisión del código.
 
-### Stack
+### 🛠️ Stack
 
-<table>
-  <tr>
-    <td><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet" alt="Java, Spring, C#, .NET" /></td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=ts,angular,react,nextjs,tailwind" alt="TypeScript, Angular, React, Next.js, Tailwind CSS" /></td>
-  </tr>
-  <tr>
-    <td><b>Datos e infraestructura</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,docker,githubactions,linux,aws" alt="PostgreSQL, MySQL, Docker, GitHub Actions, Linux, AWS" /></td>
-  </tr>
-</table>
+**Backend**
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyBmaWxsPSIjZmZmZmZmIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBkPSJNMTE3LjUgMzMuNWwuMy0uMmMtLjYtMS4xLTEuNS0yLjEtMi40LTIuNkw2Ny4xIDIuOWMtLjgtLjUtMS45LS43LTMuMS0uNy0xLjIgMC0yLjMuMy0zLjEuN2wtNDggMjcuOWMtMS43IDEtMi45IDMuNS0yLjkgNS40djU1LjdjMCAxLjEuMiAyLjMuOSAzLjRsLS4yLjFjLjUuOCAxLjIgMS41IDEuOSAxLjlsNDguMiAyNy45Yy44LjUgMS45LjcgMy4xLjcgMS4yIDAgMi4zLS4zIDMuMS0uN2w0OC0yNy45YzEuNy0xIDIuOS0zLjUgMi45LTUuNFYzNi4xYy4xLS44IDAtMS43LS40LTIuNnptLTUzLjUgNzBjLTIxLjggMC0zOS41LTE3LjctMzkuNS0zOS41UzQyLjIgMjQuNSA2NCAyNC41YzE0LjcgMCAyNy41IDguMSAzNC4zIDIwbC0xMyA3LjVDODEuMSA0NC41IDczLjEgMzkuNSA2NCAzOS41Yy0xMy41IDAtMjQuNSAxMS0yNC41IDI0LjVzMTEgMjQuNSAyNC41IDI0LjVjOS4xIDAgMTcuMS01IDIxLjMtMTIuNGwxMi45IDcuNmMtNi44IDExLjgtMTkuNiAxOS44LTM0LjIgMTkuOHpNMTE1IDYyaC0zLjJsLS45IDRoNC4xdjVoLTVsLTEuMiA2aC00LjlsMS4yLTZoLTMuOGwtMS4yIDZoLTQuOGwxLjItNkg5NHYtNWgzLjVsLjktNEg5NHYtNWg1LjNsMS4yLTZoNC45bC0xLjIgNmgzLjhsMS4yLTZoNC44bC0xLjIgNmgyLjJ2NXptLTEyLjcgNGgzLjhsLjktNGgtMy44eiIgLz48L3N2Zz4=" alt="C#" />
+<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
+
+**Frontend**
+
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+
+**Datos e infraestructura**
+
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyBmaWxsPSIjZmZmZmZmIiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8cGF0aCAgZD0iTTEwOC41OSAyNi4xNDhjLTEuODUyIDAtMy42MjIuMjExLTUuMzA1LjcxNS0xLjY4NC41MDQtMy4xMTcgMS4yMjMtNC4zNzkgMi4xODhhMTAuODI5IDEwLjgyOSAwIDAgMC0zLjAzMSAzLjQ1M2MtLjc1NyAxLjM0OC0xLjEzNyAyLjkwNi0xLjEzNyA0LjY3NiAwIDIuMTg3LjcxNiA0LjI1IDIuMTA2IDYuMTA1IDEuMzg2IDEuODk1IDMuNjYgMy4zMjQgNi43MzQgNC4yOTNsNi4xMDYgMS44OTVjMi4wNjIuNjc1IDMuNDk2IDEuMzkxIDQuMjU0IDIuMTkxLjc1Ny44MDEgMS4xMzYgMS43NjUgMS4xMzYgMi45NDUgMCAxLjcyNi0uNzU4IDMuMDc0LTIuMTkxIDQtMS40My45MjUtMy40OTIgMS4zOTEtNi4xNDUgMS4zOTEtMS42ODcgMC0zLjMyOC0uMTY4LTUuMDExLS41MDRhMjMuMTAyIDIzLjEwMiAwIDAgMS00LjYzMy0xLjQ3NmMtLjQyMS0uMTY4LS44MDEtLjMzNi0xLjA1MS0uNDE4YTIuMzU3IDIuMzU3IDAgMCAwLS43NTgtLjEzYy0uNjM0IDAtLjk2OS40MjMtLjk2OSAxLjMwNXYyLjE0OWEyLjkxOSAyLjkxOSAwIDAgMCAuMjU0IDEuMThjLjE2OC4zOC42MjkuOCAxLjMwNSAxLjE4IDEuMDk0LjYyOCAyLjczNCAxLjE3OSA0Ljg0IDEuNjgzIDIuMTA1LjUwNCA0LjI5Ny43NTggNi40ODQuNzU4IDIuMTUgMCA0LjEyOS0uMjk3IDYuMDI0LS44ODMgMS44MDgtLjU1MSAzLjM2Ny0xLjMwOSA0LjY3Mi0yLjM2IDEuMzA0LTEuMDEgMi4zMTYtMi4yNzMgMy4wNzQtMy43MDcuNzE0LTEuNDI5IDEuMDk0LTMuMDcgMS4wOTQtNC44ODIgMC0yLjE4OC0uNjMzLTQuMTY4LTEuOTM4LTUuODk1LTEuMzA0LTEuNzI3LTMuNDkxLTMuMDc0LTYuNTIzLTQuMDQzbC01Ljk4LTEuODk1Yy0yLjIzLS43MTMtMy43OS0xLjUxNi00LjYzNC0yLjMxNi0uODQtLjc5Ny0xLjI2MS0xLjgwOC0xLjI2MS0yLjk4OCAwLTEuNzI2LjY3MS0yLjk1IDEuOTgtMy43NDYgMS4zMDUtLjgwMSAzLjE5OS0xLjE4IDUuNTk4LTEuMTggMi45ODggMCA1LjY4My41NDcgOC4wODYgMS42NC43MTQuMzM3IDEuMjYxLjUwOCAxLjU5Ny41MDguNjMzIDAgLjk2OS0uNDYzLjk2OS0xLjM0N3YtMS45OGMwLS41OS0uMTI1LTEuMDUxLS4zNzktMS4zOTEtLjI1LS4zNzgtLjY3Mi0uNzE1LTEuMjYyLTEuMDUxLS40MjItLjI1NC0xLjAxMS0uNTA0LTEuNzctLjc1OGEzMi41MjggMzIuNTI4IDAgMCAwLTIuMzk4LS42NzZjLS44ODYtLjE2OC0xLjc2OS0uMzM2LTIuNzM4LS40NmEyMS4zNDcgMjEuMzQ3IDAgMCAwLTIuODItLjE2OXptLTg2LjgyMi4wODJjLTIuMzE2IDAtNC41MDguMjU0LTYuNTcuODAxLTIuMDYzLjUwNS0zLjgzMSAxLjEzNy01LjMwMyAxLjg5NS0uNTkuMjk3LS45Ny41OS0xLjE4Ljg4My0uMjExLjI5Ni0uMjkzLjgtLjI5MyAxLjQ3NnYyLjA2M2MwIC44ODIuMjkzIDEuMzA0Ljg4MyAxLjMwNC4xNjggMCAuMzc4LS4wNDMuNjc0LS4xMjUuMjkzLS4wODYuNzk2LS4yNTQgMS40NzItLjU0N2EzMy40MTYgMzMuNDE2IDAgMCAxIDQuNTQ3LTEuNDMzQTE5LjE3NiAxOS4xNzYgMCAwIDEgMjAuNTQ3IDMyYzMuMjQyIDAgNS41MTMuNjMzIDYuODYzIDEuOTM4IDEuMzA0IDEuMzAzIDEuOTggMy41MzQgMS45OCA2LjczNHYzLjA3NGMtMS42ODMtLjM3OS0zLjI4My0uNzE1LTQuODQzLS45MjYtMS41NTgtLjIxLTMuMDMxLS4zMzYtNC40NjEtLjMzNi00LjM0IDAtNy43NSAxLjA5NC0xMC4zMTYgMy4yODYtMi41NzEgMi4xODctMy44MzIgNS4wOTMtMy44MzIgOC42NzEgMCAzLjM2OCAxLjA1IDYuMDYzIDMuMTEzIDguMDg2IDIuMDY2IDIuMDIgNC44ODcgMy4wMzIgOC40MjIgMy4wMzIgNC45NyAwIDkuMDk3LTEuOTM4IDEyLjM3OS01LjgxM2EzNC4xNTMgMzQuMTUzIDAgMCAwIDEuMzA0IDIuNDg0IDEzLjI4IDEzLjI4IDAgMCAwIDEuNTE2IDEuOThjLjQyMi4zOC44NDQuNTkgMS4yNjYuNTkuMzM0IDAgLjcxNC0uMTI4IDEuMDkzLS4zNzhsMi42NTMtMS43N2MuNTQ2LS40Mi44LS44NDMuOC0xLjI2MWExLjg2IDEuODYgMCAwIDAtLjI5My0uOTcgMjIuNDY5IDIyLjQ2OSAwIDAgMS0xLjM0Ny0zLjAzYy0uMjk3LS45MjUtLjQ2NS0yLjE5LS40NjUtMy43NWgtLjA4NlY0MGMwLTQuNjMzLTEuMTc2LTguMDg2LTMuNDkyLTEwLjM2LTIuMzYtMi4yNzMtNi4wMjUtMy40MS0xMS4wMzMtMy40MXptMTkuNTggMS4wMTJjLS42NzYgMC0xLjAxMi4zNzktMS4wMTIgMS4wNTEgMCAuMjk3LjEyOS44NDQuMzc5IDEuNjg3bDkuODk0IDMyLjU0N2MuMjU0LjguNTQ3IDEuMzg3Ljg4NyAxLjY0MS4zMzYuMjk3Ljg0LjQyMiAxLjU5OC40MjJoMy42MmMuNzU5IDAgMS4zNDctLjEyNSAxLjY4NC0uNDIyLjM0LS4yOTMuNTkxLS44NC44MDEtMS42ODRsNi40ODUtMjcuMTE3IDYuNTI3IDI3LjE2Yy4xNjguODQuNDYgMS4zODcuOCAxLjY4NC4zMzcuMjkyLjg4My40MjIgMS42ODQuNDIyaDMuNjIxYy43MTUgMCAxLjI2Mi0uMTY3IDEuNTk4LS40MjIuMzQtLjI1My42MzMtLjguODg3LTEuNjRMOTAuOTQ5IDMwLjAyYy4xNjgtLjQ2LjI1LS43OTcuMjkzLTEuMDUxLjA0My0uMjU0LjA4Ni0uNDY2LjA4Ni0uNjc2IDAtLjcxNS0uMzc5LTEuMDUtMS4wNTUtMS4wNUg4Ni4zNmMtLjc1NyAwLTEuMzA4LjE2Ni0xLjY0NC40MjEtLjI5My4yNS0uNTkuOC0uODQgMS42NEw3Ni41OSA1Ny41MTdsLTYuNjUzLTI4LjIxMWMtLjE2Ni0uOC0uNDY0LTEuMzktLjgtMS42NC0uMzM2LS4yOTgtLjg4NC0uNDIzLTEuNjg0LS40MjNoLTMuMzY3Yy0uNzU4IDAtMS4zNDguMTY3LTEuNjg4LjQyMi0uMzM1LjI1LS41ODguOC0uNzk2IDEuNjRsLTYuNTcgMjcuODc2LTcuMDc1LTI3Ljg3NWMtLjI1LS44LS41MDQtMS4zOS0uODQtMS42NC0uMjk3LS4yOTgtLjg0NC0uNDIzLTEuNjQ0LS40MjNoLTQuMTI1ek0yMS42NCA0Ny40OTZhMzEuODE2IDMxLjgxNiAwIDAgMSAzLjk2LjI1IDM0LjQwMSAzNC40MDEgMCAwIDEgMy44NzIuNzE5djEuNzY1YzAgMS40MzUtLjE2OCAyLjY1My0uNDIyIDMuNjY1LS4yNSAxLjAxLS43NTggMS44OTUtMS40MyAyLjY5NS0xLjEzNyAxLjI2Mi0yLjQ4NCAyLjE4Ny00IDIuNjk1LTEuNTE2LjUwNC0yLjk0OS43NTgtNC4zMzYuNzU4LTEuOTM3IDAtMy40MS0uNTA4LTQuNDIyLTEuNTU5LTEuMDU0LTEuMDEtMS41NTgtMi40ODQtMS41NTgtNC40NjQgMC0yLjEwNi42NzUtMy43MDQgMi4wNjItNC44NCAxLjM5MS0xLjEzNyAzLjQ1NC0xLjY4NCA2LjI3NC0xLjY4NHpNMTE4IDczLjM0OGMtNC40MzIuMDYzLTkuNjY0IDEuMDUyLTEzLjYyMSAzLjgzMi0xLjIyMy44ODMtMS4wMTIgMi4wNjIuMzM2IDEuODk0IDQuNTA4LS41NDcgMTQuNDQtMS43MjYgMTYuMjEuNTQ3IDEuNzcgMi4yMy0xLjk3NiAxMS42Mi0zLjY2MyAxNS43OS0uNTA0IDEuMjYuNTkgMS43NjkgMS43MjYuOCA3LjQxLTYuMjMxIDkuMzQ4LTE5LjI0MiA3LjgzMi0yMS4xMzctLjc1Ny0uOTI1LTQuMzg4LTEuNzktOC44Mi0xLjcyNnpNMS42MyA3NS44NTljLS45MjYuMTE2LTEuMzQ3IDEuMjM2LS4zNjggMi4xMjEgMTYuNTA4IDE0LjkwMiAzOC4zNTkgMjMuODcyIDYyLjYxMyAyMy44NzIgMTcuMzA1IDAgMzcuNDMtNS40MyA1MS4yODEtMTUuNjYgMi4yNzMtMS42ODkuMjk4LTQuMjU0LTIuMDItMy4yMDQtMTUuNTMzIDYuNTctMzIuNDIxIDkuNzctNDcuNzg4IDkuNzctMjIuNzc4IDAtNDQuOC02LjI3My02Mi42NTMtMTYuNjMzLS4zOS0uMjMxLS43NTUtLjMwNC0xLjA2NC0uMjY2eiIvPgo8L3N2Zz4K" alt="AWS" />
