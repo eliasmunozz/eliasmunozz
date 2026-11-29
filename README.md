@@ -1,34 +1,29 @@
-# Elias Muñoz
+<h1 align="center">Elías Muñoz</h1>
 
-**Desarrollador backend · Java y Spring Boot · C# y .NET**
+<p align="center"><b>Desarrollador full stack con enfoque en backend · Java, Spring Boot y .NET</b></p>
 
-Ingeniero en Informática. Mi base es Java con Spring Boot y también desarrollo en C# con .NET. En el frontend trabajo
-con Angular, React y Next.js.
+Ingeniero en Informática. Desarrollo backend con Java y Spring Boot, y también con C# y .NET. En frontend trabajo con
+Angular, React y Next.js.
 
-Trabajo a diario con agentes de IA como Claude Code y Codex, así que mi tiempo se va en lo que más importa: diseñar
-bien el sistema, cuidar la seguridad y revisar que el código haga lo que tiene que hacer. He desarrollado APIs REST
-para plataformas de e-commerce B2B y B2C, integraciones con marketplaces y sistemas externos, y aplicaciones
-multitenant con la seguridad resuelta desde la base de datos.
+Me gusta construir sistemas que se puedan mantener y hacer crecer: código ordenado, buenas pruebas y despliegues
+automatizados.
 
-### En qué trabajo
-
-- **APIs y lógica de negocio:** listas de precios, condiciones por cliente, pedidos, inventario y pagos.
-- **Seguridad:** Spring Security, control de acceso por roles, aislamiento entre clientes con row level security en
-  PostgreSQL.
-- **Arquitectura:** monolitos modulares con límites verificados en tests (Spring Modulith, ArchUnit).
-- **Integraciones:** APIs de marketplaces y sistemas de terceros, y servidores MCP para asistentes de IA.
-- **Entrega continua:** Docker, GitHub Actions y pruebas end-to-end con Playwright.
+Incorporo agentes de IA como Claude Code y Codex a mi flujo de trabajo para ser más productivo, con criterio propio en
+el diseño y la revisión del código.
 
 ### Stack
 
-**Backend**
-
-<img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet" alt="Java, Spring, C#, .NET" />
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=ts,angular,react,nextjs,tailwind" alt="TypeScript, Angular, React, Next.js, Tailwind CSS" />
-
-**Datos e infraestructura**
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,docker,githubactions,linux,aws" alt="PostgreSQL, MySQL, Docker, GitHub Actions, Linux, AWS" />
+<table>
+  <tr>
+    <td><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet" alt="Java, Spring, C#, .NET" /></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,angular,react,nextjs,tailwind" alt="TypeScript, Angular, React, Next.js, Tailwind CSS" /></td>
+  </tr>
+  <tr>
+    <td><b>Datos e infraestructura</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,docker,githubactions,linux,aws" alt="PostgreSQL, MySQL, Docker, GitHub Actions, Linux, AWS" /></td>
+  </tr>
+</table>
