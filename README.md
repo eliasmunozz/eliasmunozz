@@ -2,7 +2,7 @@
 
 <p align="center"><b>Desarrollador full stack con enfoque en backend · Java, Spring Boot y Node.js</b></p>
 
-💻 Ingeniero en Informática. Desarrollo backend con Java y Spring Boot, y también con Node.js y TypeScript, sobre PostgreSQL y
+💻 Ingeniero en Informática. Desarrollo backend con Java y Spring Boot, y también con Node.js, TypeScript y Laravel (PHP), sobre PostgreSQL y
 Docker. En frontend trabajo con Angular, React y Next.js.
 
 🧩 Me gusta construir sistemas que se puedan mantener y hacer crecer: código ordenado, buenas pruebas y despliegues
@@ -15,7 +15,7 @@ el diseño y la revisión del código.
 
 **Backend**
 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" /> <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" /> <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" /> <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
 
 **Frontend**
 
